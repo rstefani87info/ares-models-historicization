@@ -1,0 +1,24 @@
+{
+  "name": "@ares/models-historicization",
+  "version": "1.0.0",
+  "description": "Application user and historicization models",
+  "author": "Roberto Stefani",
+  "license": "MIT",
+  "keywords": [
+    "historicization",
+    "history",
+    "log",
+    "logging",
+    "activities"
+  ],
+  "dependencies": {
+    "@ares/core": "workspace:^",
+    "@ares/models-dbmodelling": "workspace:^"
+  },
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./*": "./src/*"
+  },
+  "type": "module"
+}
