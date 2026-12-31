@@ -1,5 +1,6 @@
 import defaultIdentity from "../../dbModelling/src/defaultIdentity";
 
+// eslint-disable-next-line no-unused-vars
 export function setHistoricizated (entity, linkedPropertyName){
 
 }
